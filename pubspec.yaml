@@ -16,7 +16,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   freezed: ^3.2.3
-  image: ^4.5.4
+  image: ^4.7.2
   intl: ^0.20.2
 
 dev_dependencies:
